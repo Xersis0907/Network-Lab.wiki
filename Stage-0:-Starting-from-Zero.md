@@ -1,6 +1,6 @@
 Here we are creating a small business environment with an established cloud server and switch.
 
-Then client has requested the following:
+The client has requested the following:
 
 * a secure network
 * an internal Windows Domain
